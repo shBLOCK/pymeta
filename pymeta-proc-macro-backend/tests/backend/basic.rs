@@ -263,3 +263,26 @@ fn func_init() {
         }
     }
 }
+
+#[test]
+fn tokens_coerce() {
+    test_proc_macro_impl! {
+        pymeta {
+            $"foo"$
+            $True$
+            $123$
+            $3.14$
+            $b"foo"$
+            $(1, 2)$
+            $[1, 2]$
+        } => {
+            foo
+            true
+            123
+            3.14
+            b"foo"
+            (1 2)
+            [1 2]
+        }
+    }
+}

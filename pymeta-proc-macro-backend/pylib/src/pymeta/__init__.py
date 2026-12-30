@@ -141,12 +141,12 @@ class Tokens(MutableSequence[Token]):
                     append(item)
                 case str(string):
                     process_string(string)
+                case bool(value):
+                    append(Ident("true" if value else "false"))
                 case int(value):
                     append(IntLiteral(value))
                 case float(value):
                     append(FloatLiteral(value))
-                case bool(value):
-                    append(Ident("true" if value else "false"))
                 case bytes(bts) | bytearray(bts) | (memoryview() as bts):
                     append(BytesLiteral(bts))
                 case tuple(tup):
