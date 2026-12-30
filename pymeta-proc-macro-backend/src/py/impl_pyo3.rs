@@ -18,7 +18,7 @@ use proc_macro2::{Delimiter, Spacing, TokenStream, TokenTree};
 use pyo3::exceptions::{PySyntaxError, PyValueError};
 use pyo3::ffi::c_str;
 use pyo3::prelude::*;
-use pyo3::types::{PyBytes, PyCode, code::PyCodeInput, PyCodeMethods, PyDict, PyInt, PyList, PyTraceback, PyTuple};
+use pyo3::types::{PyBytes, PyCode, PyCodeMethods, PyDict, PyInt, PyList, PyTraceback, PyTuple, code::PyCodeInput};
 use pyo3::{IntoPyObjectExt, PyTypeInfo, intern};
 use std::ffi::CString;
 use std::rc::Rc;
