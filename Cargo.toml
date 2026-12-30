@@ -40,7 +40,7 @@ pymeta-proc-macro = { workspace = true }
 pymeta-proc-macro = { path = "pymeta-proc-macro", version = "1.2.1" }
 pymeta-proc-macro-backend = { path = "pymeta-proc-macro-backend", version = "1.2.1" }
 
-proc-macro2 = { version = "1.0.107", default-features = false, features = ["span-locations"] }
+proc-macro2 = { version = "1.0.113", default-features = false, features = ["span-locations"] }
 quote = { version = "1.0.47", default-features = false }
 
 [features]
